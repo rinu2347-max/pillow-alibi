@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
-"""Pillow Alibi: one funny line in the pillow's defence."""
+"""The Pillow's Alibi: one-line bounty entry."""
 
 import os
 from pathlib import Path
 
-ENTRY = (
-    "Your Honor, I didn't oversleep; the pillow filed a "
-    "restraining order against my alarm clock."
-)
+ENTRY = 'Your Honor, I held his head hostage all night - the alarm clock never stood a chance.'
 
 
 def main() -> None:
-    """Print the alibi and save it for the grader."""
+    """Print the entry and save it for the grader."""
     print(ENTRY)
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
